@@ -62,7 +62,6 @@ SPDX-License-Identifier: AGPL-3.0-or-later
                             name="representative"
                             invisible="not parent_id or is_company"
                         />
-                        <field name="legal_form" invisible="not is_company" />
                         <field
                             name="company_register_number"
                             invisible="not is_company"

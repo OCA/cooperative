@@ -132,7 +132,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
                                 required="is_company"
                             />
                             <field
-                                name="company_type"
+                                name="partner_company_type_id"
                                 readonly="state != 'draft'"
                                 invisible="not is_company"
                             />

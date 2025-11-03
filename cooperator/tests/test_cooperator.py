@@ -4,7 +4,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 from datetime import date, datetime, timedelta
-from unittest.mock import patch
 
 from freezegun import freeze_time
 
@@ -1478,31 +1477,25 @@ class CooperatorCase(TransactionCase, CooperatorTestMixin):
         is copied to the legal form field of the created partner.
         """
         subscription_request_vals = self.get_dummy_company_subscription_requests_vals()
-        # an existing type cannot be used because they are only defined in
-        # localization modules.
         subscription_request_model = self.env["subscription.request"]
-        res_partner_model = self.env["res.partner"]
-        dummy_selection = [("dummy_type", "Dummy Type")]
-        subscription_request_company_type = subscription_request_model._fields[
-            "company_type"
-        ]
-        res_partner_legal_form = res_partner_model._fields["legal_form"]
-        subscription_request_vals["company_type"] = "dummy_type"
-        with (
-            patch.object(
-                subscription_request_company_type, "selection", dummy_selection
-            ),
-            patch.object(
-                subscription_request_company_type, "_selection", dict(dummy_selection)
-            ),
-            patch.object(res_partner_legal_form, "selection", dummy_selection),
-            patch.object(res_partner_legal_form, "_selection", dict(dummy_selection)),
-        ):
-            subscription_request = subscription_request_model.create(
-                subscription_request_vals
-            )
-            self.validate_subscription_request_and_pay(subscription_request)
-            self.assertEqual(subscription_request.partner_id.legal_form, "dummy_type")
+        partner_company_type_model = self.env["res.partner.company.type"]
+        dummy_partner_company_type_id = partner_company_type_model.create(
+            {
+                "name": "Dummy Record",
+                "shortcut": "DR",
+            }
+        )
+        subscription_request_vals["partner_company_type_id"] = (
+            dummy_partner_company_type_id.id
+        )
+        subscription_request = subscription_request_model.create(
+            subscription_request_vals
+        )
+        self.validate_subscription_request_and_pay(subscription_request)
+        self.assertEqual(
+            subscription_request.partner_id.partner_company_type_id,
+            dummy_partner_company_type_id,
+        )
 
     def test_cooperator_register_number_sequence_per_company(self):
         """
