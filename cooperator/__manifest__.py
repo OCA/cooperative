@@ -17,6 +17,7 @@
         "web",
         # todo split into cooperator_partner_firstname
         "partner_firstname",
+        "partner_company_type",
         # todo split into cooperator partner_contact_birthdate
         "partner_contact_birthdate",
         # todo split into cooperator_partner_contact_gender
