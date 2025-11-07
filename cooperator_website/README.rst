@@ -36,6 +36,12 @@ for shares online.
 .. contents::
    :local:
 
+Known issues / Roadmap
+======================
+
+- Update the available company types in the form when a country has been
+  selected
+
 Changelog
 =========
 
