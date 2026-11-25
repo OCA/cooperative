@@ -19,10 +19,13 @@ class CooperatorWebsitePaymentCommon(
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.env.user.groups_id |= cls.env.ref("cooperator.cooperator_group_manager")
+        cls.env.user.group_ids |= cls.env.ref("cooperator.cooperator_group_manager")
         cls.set_up_cooperator_test_data()
         # associate website with test company
         cls.env.ref("website.default_website").company_id = cls.env.company
+        website = cls.env.ref("website.default_website")
+        if "recaptcha_v2_enabled" in website._fields:
+            website.recaptcha_v2_enabled = False
 
     def _submit_subscription_form(self):
         # open subscription form
@@ -83,7 +86,7 @@ class CooperatorWebsitePaymentCommon(
         return int(re.match(r"/invoice/transaction/(\d+)", route).group(1))
 
     def _get_last_mail_id(self):
-        return self.env["mail.mail"].search([], order="id desc", limit=1).id
+        return self.env["mail.mail"].search([], order="id desc", limit=1).id or 0
 
     def _get_new_mail_messages(self, last_mail_id):
         return self.env["mail.mail"].search([("id", ">", last_mail_id)])
