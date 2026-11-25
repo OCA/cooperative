@@ -5,12 +5,11 @@
 from freezegun import freeze_time
 
 from odoo import fields
-from odoo.tests import TransactionCase, tagged
+from odoo.tests import TransactionCase
 
 from .cooperator_test_mixin import CooperatorTestMixin
 
 
-@tagged("-at_install", "post_install")
 class TestMailTemplates(TransactionCase, CooperatorTestMixin):
     @classmethod
     def setUpClass(cls):
@@ -78,7 +77,8 @@ class TestMailTemplates(TransactionCase, CooperatorTestMixin):
         self.assertEqual(len(message), 1)
         self.assertEqual(message.recipient_ids, subscription_request.partner_id)
         self.assertEqual(
-            message.subject, "YourCompany Capital Release Request (Ref SUBJ/2023/001)"
+            message.subject,
+            f"{self.company.name} Capital Release Request (Ref SUBJ/2023/001)",
         )
         self.assertIn("Hello first name,", message.body_html)
         self.assertEqual(len(message.attachment_ids), 1)
