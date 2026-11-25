@@ -497,6 +497,12 @@ class WebsiteSubscription(http.Controller):
                     "[^0-9a-zA-Z]+", "", kwargs.get("company_register_number")
                 )
 
+        # the many2one values of the form are strings
+        for field_name, value in values.items():
+            field = sub_req_obj._fields.get(field_name)
+            if field and field.type == "many2one" and isinstance(value, str):
+                values[field_name] = int(value) if value else False
+
         subscription_request = sub_req_obj.sudo().create(values)
         values["subscription_request"] = subscription_request
 
@@ -504,7 +510,7 @@ class WebsiteSubscription(http.Controller):
             attachment_value = {
                 "name": field_value.filename,
                 "res_model": "subscription.request",
-                "res_id": subscription_request,
+                "res_id": subscription_request.id,
                 "datas": base64.encodebytes(field_value.read()),
             }
             attach_obj.sudo().create(attachment_value)
