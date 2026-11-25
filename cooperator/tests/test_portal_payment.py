@@ -10,18 +10,13 @@ from odoo.addons.payment.tests.http_common import PaymentHttpCommon
 
 from .cooperator_test_mixin import CooperatorTestMixin
 
-# while this test requires the account_payment module to be installed and
-# cooperator does not depend on account_payment, in practice it works because
-# account_payment gets installed automatically when account is installed. this
-# test is here because it covers code present in this module.
-
 
 @odoo.tests.tagged("-at_install", "post_install")
 class PortalPaymentCase(AccountPaymentCommon, PaymentHttpCommon, CooperatorTestMixin):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.env.user.groups_id |= cls.env.ref("cooperator.cooperator_group_manager")
+        cls.env.user.group_ids |= cls.env.ref("cooperator.cooperator_group_manager")
         cls.set_up_cooperator_test_data()
 
     def test_portal_payment(self):

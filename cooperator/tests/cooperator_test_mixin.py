@@ -5,6 +5,8 @@
 
 from datetime import date, datetime, timedelta
 
+from odoo import Command
+
 
 class CooperatorTestMixin:
     @classmethod
@@ -12,7 +14,15 @@ class CooperatorTestMixin:
         cls.env = cls.env(context=dict(cls.env.context, tracking_disable=True))
         cls.company = cls.env.ref("base.main_company")
         cls.company.coop_email_contact = "coop_email@example.org"
-        cls.demo_partner = cls.env.ref("base.partner_demo")
+        # the tests do not rely on the demo data
+        cls.demo_partner = cls.env["res.partner"].create({"name": "Demo Partner"})
+        cls.user_demo = cls.get_test_user("demo", "base.group_user")
+        cls.cooperator_user = cls.get_test_user(
+            "user-cooperator", "cooperator.cooperator_group_user"
+        )
+        cls.cooperator_manager = cls.get_test_user(
+            "manager-cooperator", "cooperator.cooperator_group_manager"
+        )
         company_share_category = cls.env.ref(
             "cooperator.product_category_company_share"
         )
@@ -71,6 +81,21 @@ class CooperatorTestMixin:
             cls.env["account.chart.template"].try_loading(
                 "generic_coa", cls.company, install_demo=False
             )
+        cls.set_cooperator_account(cls.company | cls.env.company)
+
+    @classmethod
+    def get_test_user(cls, login, group):
+        user = cls.env["res.users"].search([("login", "=", login)])
+        if not user:
+            user = cls.env["res.users"].create(
+                {
+                    "name": login,
+                    "login": login,
+                    "email": f"{login}@example.org",
+                    "group_ids": [Command.link(cls.env.ref(group).id)],
+                }
+            )
+        return user
 
     @classmethod
     def create_company(cls, name):
@@ -83,7 +108,27 @@ class CooperatorTestMixin:
         cls.env["account.chart.template"].try_loading(
             cls.company.chart_template, company, install_demo=False
         )
+        cls.set_cooperator_account(company)
         return company
+
+    @classmethod
+    def set_cooperator_account(cls, companies):
+        # created by the demo data, which the tests do not rely on
+        for company in companies.filtered(lambda c: not c.property_cooperator_account):
+            company.property_cooperator_account = (
+                cls.env["account.account"]
+                .sudo()
+                .with_company(company)
+                .create(
+                    {
+                        "code": "416101",
+                        "name": "Cooperators",
+                        "account_type": "asset_receivable",
+                        "reconcile": True,
+                        "company_ids": [Command.set(company.ids)],
+                    }
+                )
+            )
 
     @classmethod
     def pay_invoice(cls, invoice, payment_date=None):
