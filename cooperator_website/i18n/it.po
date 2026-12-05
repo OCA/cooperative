@@ -1,0 +1,324 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* cooperator_website
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: none\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.address_template
+msgid "<option value=\"\">Country...</option>"
+msgstr "<option value=\"\">Nazione...</option>"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.cooperator_thanks
+msgid ""
+"<span>Your subscription has been <b>successfully</b> registered.</span>"
+msgstr ""
+"<span>La tua domanda di ammissione è stata registrata "
+"<b>correttamente</b>.</span>"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.address_template
+msgid "Address"
+msgstr "Indirizzo"
+
+#. module: cooperator_website
+#. odoo-python
+#: code:addons/cooperator_website/controllers/main.py:0
+msgid ""
+"An account already exists for this email address. Please log in before "
+"filling in the form."
+msgstr ""
+"Esiste già un account per questo indirizzo e-mail. Accedere prima di "
+"compilare il modulo."
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.main_form_template
+msgid "Are you already a cooperator?"
+msgstr "Sei già socio?"
+
+#. module: cooperator_website
+#: model:website.menu,name:cooperator_website.menu_becomecooperator
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecooperator
+msgid "Become Cooperator"
+msgstr "Diventa socio"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+msgid "Become Cooperator as Company"
+msgstr "Diventa socio come azienda"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.contact_template
+msgid "Bourdon"
+msgstr "Rossi"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.address_template
+msgid "Bruxelles"
+msgstr "Roma"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.address_template
+msgid "City"
+msgstr "Città"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+msgid "Company Info"
+msgstr "Informazioni azienda"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+msgid "Company Register Number"
+msgstr "Numero di registro delle imprese"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+msgid "Company email"
+msgstr "E-mail azienda"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+msgid "Company name"
+msgstr "Nome azienda"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+msgid "Company type"
+msgstr "Forma giuridica"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecooperator
+msgid "Confirm Email"
+msgstr "Conferma e-mail"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+msgid "Contact Person"
+msgstr "Persona di contatto"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.address_template
+msgid "Country"
+msgstr "Nazione"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.contact_template
+msgid "Date of birth"
+msgstr "Data di nascita"
+
+#. module: cooperator_website
+#. odoo-python
+#: code:addons/cooperator_website/controllers/main.py:0
+msgid "Date of birth cannot be in the future."
+msgstr "La data di nascita non può essere nel futuro."
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.contact_template
+msgid "Didier"
+msgstr "Mario"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.main_form_template
+msgid "Do you already have an account?"
+msgstr "Hai già un account?"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.main_form_template
+msgid "Do you want to modify your personal information first?"
+msgstr "Vuoi prima modificare i tuoi dati personali?"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecooperator
+msgid "Email"
+msgstr "E-mail"
+
+#. module: cooperator_website
+#. odoo-python
+#: code:addons/cooperator_website/controllers/main.py:0
+msgid "Email and confirmation email addresses don't match."
+msgstr "L'indirizzo e-mail e la conferma non corrispondono."
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.rules_template
+msgid "Financial Risk"
+msgstr "Rischio finanziario"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.contact_template
+msgid "First Name"
+msgstr "Nome"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+msgid "Function"
+msgstr "Funzione"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.contact_template
+msgid "Gender"
+msgstr "Genere"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.rules_template
+msgid "Generic Rules"
+msgstr "Regole generali"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.cooperator_thanks
+msgid "Go to Homepage"
+msgstr "Vai alla pagina iniziale"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.rules_template
+msgid "Identity card scan"
+msgstr "Scansione del documento d'identità"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.rules_template
+msgid "Internal Rules"
+msgstr "Regolamento interno"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+msgid "Is a company?"
+msgstr "È un'azienda?"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.contact_template
+msgid "Language"
+msgstr "Lingua"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.contact_template
+msgid "Last Name"
+msgstr "Cognome"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.main_form_template
+msgid "Logged"
+msgstr "Connesso"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+msgid "Main Address"
+msgstr "Indirizzo principale"
+
+#. module: cooperator_website
+#. odoo-python
+#: code:addons/cooperator_website/controllers/main.py:0
+msgid "Number of shares must be at least %(min_qty)s."
+msgstr "Il numero di quote deve essere almeno %(min_qty)s."
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.contact_template
+msgid "Phone"
+msgstr "Telefono"
+
+#. module: cooperator_website
+#. odoo-python
+#: code:addons/cooperator_website/controllers/main.py:0
+msgid "Please enter the full birth year with all digits (e.g., 1990, not 90)."
+msgstr "Inserire l'anno di nascita con tutte le cifre (es. 1990, non 90)."
+
+#. module: cooperator_website
+#. odoo-python
+#: code:addons/cooperator_website/controllers/main.py:0
+msgid "Please upload a scan of your ID card."
+msgstr "Caricare una scansione del documento di identità."
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.rules_template
+msgid "Privacy Policy"
+msgstr "Informativa sulla privacy"
+
+#. module: cooperator_website
+#. odoo-python
+#: code:addons/cooperator_website/controllers/main.py:0
+msgid "Provided IBAN is not valid."
+msgstr "Il codice IBAN fornito non è valido."
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.main_form_template
+msgid "Send"
+msgstr "Invia"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.shares_template
+msgid "Share number"
+msgstr "Numero di quote"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.shares_template
+msgid "Share type"
+msgstr "Tipo di quota"
+
+#. module: cooperator_website
+#. odoo-python
+#: code:addons/cooperator_website/controllers/main.py:0
+msgid "Some mandatory fields have not been filled."
+msgstr "Alcuni campi obbligatori non sono stati compilati."
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+msgid "Super Cooperative"
+msgstr "Cooperativa Esempio"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.cooperator_thanks
+msgid "Thank You!"
+msgstr "Grazie!"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.shares_template
+msgid "Total"
+msgstr "Totale"
+
+#. module: cooperator_website
+#. odoo-python
+#: code:addons/cooperator_website/controllers/main.py:0
+msgid ""
+"You can't subscribe for an amount that exceeds "
+"%(amount)s%(currency_symbol)s."
+msgstr ""
+"Non è possibile sottoscrivere un importo superiore a "
+"%(amount)s%(currency_symbol)s."
+
+#. module: cooperator_website
+#. odoo-python
+#: code:addons/cooperator_website/controllers/main.py:0
+msgid "You can't subscribe to two different types of share."
+msgstr "Non si possono sottoscrivere due tipi di quota diversi."
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.address_template
+msgid "Zip / Postal Code"
+msgstr "CAP"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+msgid "administration@mycoop.be"
+msgstr "amministrazione@example.org"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecompanycooperator
+#: model_terms:ir.ui.view,arch_db:cooperator_website.becomecooperator
+msgid "didier.bourdon@mycoop.be"
+msgstr "mario.rossi@example.org"
+
+#. module: cooperator_website
+#: model_terms:ir.ui.view,arch_db:cooperator_website.address_template
+msgid "rue Van Hove 199"
+msgstr "Via Roma 1"
