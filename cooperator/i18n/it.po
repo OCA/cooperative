@@ -1,0 +1,3062 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* cooperator
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: none\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: cooperator
+#: model:ir.actions.report,print_report_name:cooperator.action_cooperator_report_certificate
+msgid "\"Certificate %s\" % (object.cooperator_register_number or \"\")"
+msgstr "\"Certificato %s\" % (object.cooperator_register_number or \"\")"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "%s is not available to companies"
+msgstr "%s non è disponibile per le aziende"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "%s is not available to individuals"
+msgstr "%s non è disponibile per i privati"
+
+#. module: cooperator
+#: model:ir.actions.report,print_report_name:cooperator.action_cooperator_invoices
+msgid ""
+"(object.name or \"capital_release_request\").replace(\"/\", \"_\") + "
+"(object.state == \"draft\" and \"_draft\" or \"\")"
+msgstr ""
+"(object.name or \"capital_release_request\").replace(\"/\", \"_\") + "
+"(object.state == \"draft\" and \"_draft\" or \"\")"
+
+#. module: cooperator
+#: model:mail.template,body_html:cooperator.email_template_share_update_no_shares
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Hello\n"
+"        <t t-if=\"object.is_company\" t-out=\"object.get_representative().firstname\"/>\n"
+"        <t t-else=\"\" t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        We confirm that the adaptation on your shares portfolio has been performed succesfully. You have no remaining shares.\n"
+"        <br/><br/>\n"
+"        Thank you for your support.\n"
+"        <br/><br/>\n"
+"        Sustainably yours,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Gentile\n"
+"        <t t-if=\"object.is_company\" t-out=\"object.get_representative().firstname\"/>\n"
+"        <t t-else=\"\" t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        Le confermiamo che la variazione delle sue quote è stata registrata. Non possiede più alcuna quota.\n"
+"        <br/><br/>\n"
+"        La ringraziamo per il suo sostegno.\n"
+"        <br/><br/>\n"
+"        Cordiali saluti,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+
+#. module: cooperator
+#: model:mail.template,body_html:cooperator.email_template_share_update
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Hello\n"
+"        <t t-if=\"object.is_company\" t-out=\"object.get_representative().firstname\"/>\n"
+"        <t t-else=\"\" t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        We confirm that the adaptation on your shares portfolio has been performed succesfully. Your cooperator certificate has been adapted accordingly.\n"
+"        <br/><br/>\n"
+"        Please find in attachment your <t t-out=\"object.env.company.name\"/> cooperator certificate.\n"
+"        <br/><br/>\n"
+"        Sustainably yours,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Gentile\n"
+"        <t t-if=\"object.is_company\" t-out=\"object.get_representative().firstname\"/>\n"
+"        <t t-else=\"\" t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        Le confermiamo che la variazione delle sue quote è stata registrata. Il suo certificato di socio è stato aggiornato di conseguenza.\n"
+"        <br/><br/>\n"
+"        In allegato trova il suo certificato di socio di <t t-out=\"object.env.company.name\"/>.\n"
+"        <br/><br/>\n"
+"        Cordiali saluti,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+
+#. module: cooperator
+#: model:mail.template,body_html:cooperator.email_template_share_transfer
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Hello\n"
+"        <t t-if=\"object.is_company\" t-out=\"object.get_representative().firstname\"/>\n"
+"        <t t-else=\"\" t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        We confirm that the shares have been transferred to you. If you were not already a cooperator, you are now a shareholder of our cooperative.\n"
+"        <br/><br/>\n"
+"        Please find in attachment your <t t-out=\"object.env.company.name\"/> cooperator certificate.\n"
+"        <br/><br/>\n"
+"        Sustainably yours,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Gentile\n"
+"        <t t-if=\"object.is_company\" t-out=\"object.get_representative().firstname\"/>\n"
+"        <t t-else=\"\" t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        Le confermiamo che le quote le sono state trasferite. Se non era già socio, ora è socio della nostra cooperativa.\n"
+"        <br/><br/>\n"
+"        In allegato trova il suo certificato di socio di <t t-out=\"object.env.company.name\"/>.\n"
+"        <br/><br/>\n"
+"        Cordiali saluti,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+
+#. module: cooperator
+#: model:mail.template,body_html:cooperator.email_template_share_increase
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Hello\n"
+"        <t t-if=\"object.is_company\" t-out=\"object.get_representative().firstname\"/>\n"
+"        <t t-else=\"\" t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        We confirm the reception of your payment for the new share(s) you have taken.\n"
+"        <br/><br/>\n"
+"        Please find in attachment your <t t-out=\"object.env.company.name\"/> cooperator certificate.\n"
+"        <br/><br/>\n"
+"        Sustainably yours,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Gentile\n"
+"        <t t-if=\"object.is_company\" t-out=\"object.get_representative().firstname\"/>\n"
+"        <t t-else=\"\" t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        Le confermiamo di aver ricevuto il versamento per le nuove quote sottoscritte.\n"
+"        <br/><br/>\n"
+"        In allegato trova il suo certificato di socio di <t t-out=\"object.env.company.name\"/>.\n"
+"        <br/><br/>\n"
+"        Cordiali saluti,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+
+#. module: cooperator
+#: model:mail.template,body_html:cooperator.email_template_certificate
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Hello\n"
+"        <t t-if=\"object.is_company\" t-out=\"object.get_representative().firstname\"/>\n"
+"        <t t-else=\"\" t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        We confirm the reception of your payment. You are now a shareholder of our cooperative.\n"
+"        <br/><br/>\n"
+"        Please find in attachment your <t t-out=\"object.env.company.name\"/> cooperator certificate.\n"
+"        <br/><br/>\n"
+"        Sustainably yours,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Gentile\n"
+"        <t t-if=\"object.is_company\" t-out=\"object.get_representative().firstname\"/>\n"
+"        <t t-else=\"\" t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        Le confermiamo di aver ricevuto il versamento. Ora è socio della nostra cooperativa.\n"
+"        <br/><br/>\n"
+"        In allegato trova il suo certificato di socio di <t t-out=\"object.env.company.name\"/>.\n"
+"        <br/><br/>\n"
+"        Cordiali saluti,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+
+#. module: cooperator
+#: model:mail.template,body_html:cooperator.email_template_waiting_list
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Hello\n"
+"        <t t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        Thank you for your subscription request. There are currently no projects to raise funds for, thus we added it on waiting list. We will contact you as soon as the subscription requests are re-opened.\n"
+"        <br/><br/>\n"
+"        Do not hesitate to contact us if you have any questions.\n"
+"        <br/><br/>\n"
+"        Sustainably yours,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Gentile\n"
+"        <t t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        La ringraziamo per la sua domanda di ammissione. Al momento non ci sono progetti per cui raccogliere capitale, quindi l'abbiamo inserita nella lista d'attesa. La contatteremo appena le sottoscrizioni saranno riaperte.\n"
+"        <br/><br/>\n"
+"        Per qualsiasi domanda non esiti a contattarci.\n"
+"        <br/><br/>\n"
+"        Cordiali saluti,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+
+#. module: cooperator
+#: model:mail.template,body_html:cooperator.email_template_confirmation
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Hello\n"
+"        <t t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        We have received your subscription request<t t-if=\"object.is_company\"> on behalf of <t t-out=\"object.company_name\"/></t>. Thank you for your support.\n"
+"        <br/><br/>\n"
+"        Your request will be soon processed by our team. If all the provided information is correct you will soon receive the payment information in another message.\n"
+"        <br/><br/>\n"
+"        Do not hesitate to contact us if you have any questions.\n"
+"        <br/><br/>\n"
+"        Sustainably yours,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Gentile\n"
+"        <t t-out=\"object.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        We have received your subscription request<t t-if=\"object.is_company\"> on behalf of <t t-out=\"object.company_name\"/></t>. La ringraziamo per il suo sostegno.\n"
+"        <br/><br/>\n"
+"        La sua richiesta sarà esaminata a breve. Se tutti i dati forniti sono corretti, riceverà in un altro messaggio le indicazioni per il versamento.\n"
+"        <br/><br/>\n"
+"        Per qualsiasi domanda non esiti a contattarci.\n"
+"        <br/><br/>\n"
+"        Cordiali saluti,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+
+#. module: cooperator
+#: model:mail.template,body_html:cooperator.email_template_release_capital
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Hello\n"
+"        <t t-out=\"object.subscription_request.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        Please find in attachment all the necessary information for the payment. We kindly remind you that your subscription will be effective only once we received the payment.\n"
+"        <br/><br/>\n"
+"        Do not forget to add the structured communication to the payment.\n"
+"        <br/><br/>\n"
+"        Sustainably yours,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Gentile\n"
+"        <t t-out=\"object.subscription_request.firstname\"/>,\n"
+"        <br/><br/>\n"
+"        In allegato trova tutte le indicazioni per il versamento. Le ricordiamo che la sottoscrizione sarà efficace solo dopo aver ricevuto il versamento.\n"
+"        <br/><br/>\n"
+"        Non dimentichi di indicare nel versamento la causale riportata.\n"
+"        <br/><br/>\n"
+"        Cordiali saluti,\n"
+"    </p>\n"
+"            </div>\n"
+"        "
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+msgid "<span>Amount</span>"
+msgstr "<span>Importo</span>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_certificate_document
+msgid "<span>Certificate generated on</span>"
+msgstr "<span>Certificato generato il</span>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_certificate_document
+msgid "<span>Cooperator Certificate</span>"
+msgstr "<span>Certificato di socio</span>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_register
+msgid "<span>Cooperator Register</span>"
+msgstr "<span>Libro soci</span>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+msgid "<span>Description</span>"
+msgstr "<span>Descrizione</span>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+msgid "<span>Part Type</span>"
+msgstr "<span>Tipo di quota</span>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+msgid "<span>Quantity</span>"
+msgstr "<span>Quantità</span>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+msgid "<span>Request to Release Capital</span>"
+msgstr "<span>Richiesta di versamento del capitale</span>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_subscription_register
+msgid "<span>Subscription Register</span>"
+msgstr "<span>Registro delle sottoscrizioni</span>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+msgid "<span>Unit Price</span>"
+msgstr "<span>Prezzo unitario</span>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_certificate_document
+msgid "<span>share(s)</span>"
+msgstr "<span>quote</span>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+msgid "<strong>Account Number:</strong>"
+msgstr "<strong>Numero conto:</strong>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+msgid "<strong>Amount Due</strong>"
+msgstr "<strong>Importo da versare</strong>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+msgid "<strong>Request Date:</strong>"
+msgstr "<strong>Data richiesta:</strong>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_certificate_document
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+msgid "<strong>Total</strong>"
+msgstr "<strong>Totale</strong>"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+msgid "<strong>Your Contact:</strong>"
+msgstr "<strong>Referente:</strong>"
+
+#. module: cooperator
+#: model:ir.model.constraint,message:cooperator.constraint_cooperative_membership_company_id_cooperator_register_numbe_key
+msgid "A cooperator register number must be unique (per company)"
+msgstr "Il numero di socio deve essere univoco (per azienda)"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/wizard/partner_create_subscription.py:0
+msgid "A person can't be representative of two different companies."
+msgstr "Una persona non può rappresentare due aziende diverse."
+
+#. module: cooperator
+#: model:ir.model.constraint,message:cooperator.constraint_subscription_register_company_id_register_number_operation_key
+msgid "A register operation number must be unique (per company)"
+msgstr ""
+"Il numero di operazione del registro deve essere univoco (per azienda)"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_account_chart_template
+msgid "Account Chart Template"
+msgstr "Modello di piano dei conti"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__iban
+msgid "Account Number"
+msgstr "Numero conto"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Accounting"
+msgstr "Contabilità"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__message_needaction
+msgid "Action Needed"
+msgstr "Azione richiesta"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__active
+msgid "Active"
+msgstr "Attivo"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__activity_ids
+msgid "Activities"
+msgstr "Attività"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__activities_address
+msgid "Activities address"
+msgstr "Indirizzo attività"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__activities_city
+msgid "Activities city"
+msgstr "Città attività"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__activities_country_id
+msgid "Activities country"
+msgstr "Paese attività"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__activities_zip_code
+msgid "Activities zip Code"
+msgstr "CAP attività"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Decorazione eccezione attività"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__activity_state
+msgid "Activity State"
+msgstr "Stato attività"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Icona tipo attività"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__address
+msgid "Address"
+msgstr "Indirizzo"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__type
+#: model:ir.model.fields,field_description:cooperator.field_res_users__type
+msgid "Address Type"
+msgstr "Tipo indirizzo"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__allow_id_card_upload
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__allow_id_card_upload
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Allow ID Card upload"
+msgstr "Consenti il caricamento del documento d'identità"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.operation_request_form
+msgid "Approve"
+msgstr "Approva"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__operation_request__state__approved
+msgid "Approved"
+msgstr "Approvata"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__data_policy_approved
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__data_policy_approved
+#: model:ir.model.fields,field_description:cooperator.field_res_users__data_policy_approved
+msgid "Approved Data Policy"
+msgstr "Informativa sui dati approvata"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__financial_risk_approved
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__financial_risk_approved
+#: model:ir.model.fields,field_description:cooperator.field_res_users__financial_risk_approved
+msgid "Approved Financial Risk"
+msgstr "Rischio finanziario approvato"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__internal_rules_approved
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__internal_rules_approved
+#: model:ir.model.fields,field_description:cooperator.field_res_users__internal_rules_approved
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__internal_rules_approved
+msgid "Approved Internal Rules"
+msgstr "Regolamento interno approvato"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__generic_rules_approved
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__generic_rules_approved
+#: model:ir.model.fields,field_description:cooperator.field_res_users__generic_rules_approved
+msgid "Approved generic rules"
+msgstr "Regole generali approvate"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_request_filter
+msgid "Archived"
+msgstr "In archivio"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__message_attachment_count
+msgid "Attachment Count"
+msgstr "Conteggio allegati"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Automatically create a portal user for cooperators"
+msgstr "Crea automaticamente un utente del portale per i soci"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__bank_account
+msgid "Bank account"
+msgstr "Conto bancario"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_tree
+msgid "Block"
+msgstr "Blocca"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__state__blocked
+msgid "Blocked"
+msgstr "Bloccata"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__board_representative
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__board_representative
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Board representative name"
+msgstr "Nome del rappresentante del CdA"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__signature_scan
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__signature_scan
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Board representative signature"
+msgstr "Firma del rappresentante del CdA"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__bottom_logo1
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__bottom_logo1
+msgid "Bottom logo 1"
+msgstr "Logo inferiore 1"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__bottom_logo2
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__bottom_logo2
+msgid "Bottom logo 2"
+msgstr "Logo inferiore 2"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__source__crm
+msgid "CRM"
+msgstr "CRM"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_product_product__by_company
+#: model:ir.model.fields,field_description:cooperator.field_product_template__by_company
+msgid "Can be subscribed by companies?"
+msgstr "Sottoscrivibile dalle aziende?"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_product_product__by_individual
+#: model:ir.model.fields,field_description:cooperator.field_product_template__by_individual
+msgid "Can be subscribed by individuals?"
+msgstr "Sottoscrivibile dalle persone fisiche?"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.operation_request_form
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_view_form
+#: model_terms:ir.ui.view,arch_db:cooperator.view_create_subscription
+#: model_terms:ir.ui.view,arch_db:cooperator.view_update_share_line_info
+#: model_terms:ir.ui.view,arch_db:cooperator.view_validate_subscription_request
+msgid "Cancel"
+msgstr "Annulla"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__operation_request__state__cancelled
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__state__cancelled
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+msgid "Cancelled"
+msgstr "Annullata"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/res_partner.py:0
+msgid "Cannot set %(name)s field on %(record)s: %(delegate)s is not set"
+msgstr ""
+"Impossibile impostare il campo %(name)s su %(record)s: %(delegate)s non è "
+"impostato"
+
+#. module: cooperator
+#: model:ir.actions.report,name:cooperator.action_cooperator_invoices
+msgid "Capital Release Request"
+msgstr "Richiesta di versamento del capitale"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Capital Release Request Email Message"
+msgstr "Messaggio e-mail della richiesta di versamento del capitale"
+
+#. module: cooperator
+#: model:mail.template,name:cooperator.email_template_release_capital
+msgid "Capital Release Request: Sending"
+msgstr "Richiesta di versamento del capitale: invio"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__cooperator_capital_release_mail_template
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__cooperator_capital_release_mail_template
+msgid "Capital release email template"
+msgstr "Modello e-mail della richiesta di versamento del capitale"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__capital_release_request
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_view_form
+msgid "Capital release request"
+msgstr "Richiesta di versamento del capitale"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Certificate Email Message"
+msgstr "Messaggio e-mail del certificato"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__cooperator_certificate_mail_template
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__cooperator_certificate_mail_template
+msgid "Certificate email template"
+msgstr "Modello e-mail del certificato"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__cooperator_certificate_increase_mail_template
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__cooperator_certificate_increase_mail_template
+msgid "Certificate increase email template"
+msgstr "Modello e-mail del certificato per ulteriore sottoscrizione"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_cooperative_membership__is_company
+msgid "Check if the contact is a company, otherwise it is a person"
+msgstr "Controlla se il contatto è un'azienda, altrimenti è una persona"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_cooperative_membership__cooperator
+#: model:ir.model.fields,help:cooperator.field_res_partner__cooperator
+#: model:ir.model.fields,help:cooperator.field_res_users__cooperator
+msgid "Check this box if this contact is a cooperator (effective or not)."
+msgstr "Selezionare se il contatto è un socio (effettivo o no)."
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_cooperative_membership__member
+#: model:ir.model.fields,help:cooperator.field_res_partner__member
+#: model:ir.model.fields,help:cooperator.field_res_users__member
+msgid "Check this box if this cooperator is an effective member."
+msgstr "Selezionare se il socio è un socio effettivo."
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_cooperative_membership__old_member
+#: model:ir.model.fields,help:cooperator.field_res_partner__old_member
+#: model:ir.model.fields,help:cooperator.field_res_users__old_member
+msgid "Check this box if this cooperator is no more an effective member."
+msgstr "Selezionare se il socio non è più un socio effettivo."
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_subscription_request__skip_iban_control
+msgid "Check to bypass iban format control."
+msgstr "Selezionare per saltare il controllo del formato dell'IBAN."
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_res_company__display_data_policy_approval
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__display_data_policy_approval
+msgid ""
+"Choose to display a data policy checkbox on the cooperator website form."
+msgstr ""
+"Mostra la casella dell'informativa sui dati nel modulo di adesione del sito."
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_res_company__display_financial_risk_approval
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__display_financial_risk_approval
+msgid ""
+"Choose to display a financial risk checkbox on the cooperator website form."
+msgstr ""
+"Mostra la casella del rischio finanziario nel modulo di adesione del sito."
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_res_company__display_internal_rules_approval
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__display_internal_rules_approval
+msgid ""
+"Choose to display an internal rules checkbox on the cooperator website form."
+msgstr ""
+"Mostra la casella del regolamento interno nel modulo di adesione del sito."
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_res_company__display_generic_rules_approval
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__display_generic_rules_approval
+msgid ""
+"Choose to display generic rules checkbox on the cooperator website form."
+msgstr ""
+"Mostra la casella delle regole generali nel modulo di adesione del sito."
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__city
+msgid "City"
+msgstr "Città"
+
+#. module: cooperator
+#: model_terms:ir.actions.act_window,help:cooperator.product_template_action
+msgid "Click to define a new share product."
+msgstr "Fare clic per definire un nuovo tipo di quota."
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_res_company
+#: model_terms:ir.ui.view,arch_db:cooperator.cooperative_membership_view_search
+msgid "Companies"
+msgstr "Aziende"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__company_id
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__company_id
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__company_id
+#: model:ir.model.fields,field_description:cooperator.field_share_line__company_id
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__company_id
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__company_id
+msgid "Company"
+msgstr "Azienda"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_share_line__company_currency_id
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__company_currency_id
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__company_currency_id
+msgid "Company Currency"
+msgstr "Valuta aziendale"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__company_register_number
+#: model:ir.model.fields,field_description:cooperator.field_res_users__company_register_number
+msgid "Company Register Number"
+msgstr "Numero di registro delle imprese"
+
+#. module: cooperator
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_company_representative
+#: model_terms:ir.ui.view,arch_db:cooperator.view_res_partner_filter
+msgid "Company Representatives"
+msgstr "Rappresentanti azienda"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__company_email
+msgid "Company email"
+msgstr "E-mail azienda"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__company_name
+msgid "Company name"
+msgstr "Nome azienda"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__company_register_number
+msgid "Company register number"
+msgstr "Numero di registro delle imprese"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__partner_company_type_id
+msgid "Company type"
+msgstr "Forma giuridica"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_res_config_settings
+msgid "Config Settings"
+msgstr "Impostazioni di configurazione"
+
+#. module: cooperator
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_config
+#: model_terms:ir.ui.view,arch_db:cooperator.product_template_form_view
+msgid "Configuration"
+msgstr "Configurazione"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_res_partner
+msgid "Contact"
+msgstr "Contatto"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Contact Email"
+msgstr "E-mail di contatto"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Contact email address for cooperators"
+msgstr "E-mail di contatto per i soci"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__coop_email_contact
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__coop_email_contact
+msgid "Contact email address for the cooperator"
+msgstr "Indirizzo e-mail di contatto del socio"
+
+#. module: cooperator
+#: model:ir.actions.act_window,name:cooperator.action_company_representative_form
+#: model:ir.actions.act_window,name:cooperator.action_partner_cooperator_candidate_form
+#: model:ir.actions.act_window,name:cooperator.action_partner_cooperator_form
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_main_coop
+msgid "Contacts"
+msgstr "Contatti"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__operation_request__operation_type__convert
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_register__type__convert
+msgid "Conversion"
+msgstr "Conversione"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_register_filter
+msgid "Convert"
+msgstr "Converti"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__share_to_product_id
+msgid "Convert to this share type"
+msgstr "Convertire a questo tipo di quota"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid "Converting just part of the shares is not yet implemented"
+msgstr "La conversione di una parte delle quote non è ancora implementata"
+
+#. module: cooperator
+#: model:ir.module.category,name:cooperator.module_category_cooperator_management
+msgid "Cooperative Management"
+msgstr "Gestione cooperativa"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_cooperative_membership
+msgid "Cooperative Membership"
+msgstr "Qualità di socio"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__cooperative_membership_id
+#: model:ir.model.fields,field_description:cooperator.field_res_users__cooperative_membership_id
+msgid "Cooperative Membership For Current Company"
+msgstr "Qualità di socio per l'azienda attuale"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__cooperative_membership_ids
+#: model:ir.model.fields,field_description:cooperator.field_res_users__cooperative_membership_ids
+msgid "Cooperative Memberships"
+msgstr "Qualità di socio"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__partner_id
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_users__cooperator
+#: model:ir.model.fields,field_description:cooperator.field_share_line__partner_id
+#: model:ir.model.fields,field_description:cooperator.field_share_line_update_info__cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__partner_id
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__partner_id
+#: model_terms:ir.ui.view,arch_db:cooperator.report_subscription_register
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_view_form
+#: model_terms:ir.ui.view,arch_db:cooperator.view_share_line_filter
+msgid "Cooperator"
+msgstr "Socio"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__property_cooperator_account
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__property_cooperator_account
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Cooperator Account"
+msgstr "Conto soci"
+
+#. module: cooperator
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_cooperator_candidate
+#: model_terms:ir.ui.view,arch_db:cooperator.view_res_partner_filter
+msgid "Cooperator Candidates"
+msgstr "Aspiranti soci"
+
+#. module: cooperator
+#: model:ir.actions.report,name:cooperator.action_cooperator_report_certificate
+msgid "Cooperator Certificate"
+msgstr "Certificato di socio"
+
+#. module: cooperator
+#: model:ir.actions.act_window,name:cooperator.action_move_out_invoice_type
+msgid "Cooperator Invoices"
+msgstr "Richieste di versamento dei soci"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__cooperator_register_number
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__cooperator_register_number
+#: model:ir.model.fields,field_description:cooperator.field_res_users__cooperator_register_number
+msgid "Cooperator Number"
+msgstr "Numero di socio"
+
+#. module: cooperator
+#: model:ir.actions.act_window,name:cooperator.cooperator_register_action
+#: model:ir.actions.report,name:cooperator.action_report_cooperator_register
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_register
+msgid "Cooperator Register"
+msgstr "Libro soci"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__cooperator_type
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__cooperator_type
+#: model:ir.model.fields,field_description:cooperator.field_res_users__cooperator_type
+msgid "Cooperator Type"
+msgstr "Tipo di quota"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__coop_candidate
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__coop_candidate
+#: model:ir.model.fields,field_description:cooperator.field_res_users__coop_candidate
+msgid "Cooperator candidate"
+msgstr "Aspirante socio"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_mail_template__is_cooperator_template
+msgid "Cooperator mail template"
+msgstr "Modello e-mail per i soci"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/res_company.py:0
+msgid "Cooperator number sequence"
+msgstr "Sequenza dei numeri di socio"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/res_company.py:0
+msgid "Cooperator register operation sequence"
+msgstr "Sequenza delle operazioni del libro soci"
+
+#. module: cooperator
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_cooperator
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_main
+#: model:res.groups.privilege,name:cooperator.res_groups_privilege_cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+#: model_terms:ir.ui.view,arch_db:cooperator.view_res_partner_filter
+msgid "Cooperators"
+msgstr "Soci"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__country_id
+msgid "Country"
+msgstr "Nazione"
+
+#. module: cooperator
+#: model:ir.actions.act_window,name:cooperator.action_view_create_subscription
+#: model_terms:ir.ui.view,arch_db:cooperator.view_create_subscription
+#: model_terms:ir.ui.view,arch_db:cooperator.view_partner_form
+msgid "Create Subscription"
+msgstr "Crea domanda di ammissione"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_partner_create_subscription
+msgid "Create Subscription From Partner"
+msgstr "Crea domanda di ammissione dal partner"
+
+#. module: cooperator
+#: model_terms:ir.actions.act_window,help:cooperator.action_move_out_invoice_type
+msgid "Create a customer invoice"
+msgstr "Crea una fattura cliente"
+
+#. module: cooperator
+#: model_terms:ir.actions.act_window,help:cooperator.action_move_out_invoice_type
+msgid ""
+"Create invoices, register payments and keep track of the discussions with "
+"your customers."
+msgstr ""
+"Crea fatture, registra pagamenti e tieni traccia della messaggistica con i "
+"tuoi clienti."
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__create_user
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__create_user
+msgid "Create user for cooperator"
+msgstr "Crea utente per il socio"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Create users for cooperators"
+msgstr "Crea utenti per i soci"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__create_uid
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__create_uid
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__create_uid
+#: model:ir.model.fields,field_description:cooperator.field_share_line__create_uid
+#: model:ir.model.fields,field_description:cooperator.field_share_line_update_info__create_uid
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__create_uid
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__create_uid
+#: model:ir.model.fields,field_description:cooperator.field_validate_subscription_request__create_uid
+msgid "Created by"
+msgstr "Creato da"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__create_date
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__create_date
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__create_date
+#: model:ir.model.fields,field_description:cooperator.field_share_line__create_date
+#: model:ir.model.fields,field_description:cooperator.field_share_line_update_info__create_date
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__create_date
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__create_date
+#: model:ir.model.fields,field_description:cooperator.field_validate_subscription_request__create_date
+msgid "Created on"
+msgstr "Creato il"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Custom Email Template"
+msgstr "Modello e-mail personalizzato"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Custom Email Template For New Cooperators"
+msgstr "Modello e-mail personalizzato per i nuovi soci"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Custom Email Template For Share Increase"
+msgstr "Modello e-mail personalizzato per ulteriore sottoscrizione"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Custom Email Template With No Remaining Shares"
+msgstr "Modello e-mail personalizzato senza quote residue"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Data Policy"
+msgstr "Informativa sui dati"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__data_policy_approval_text
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__data_policy_approval_text
+msgid "Data Policy Approval Text"
+msgstr "Testo di approvazione dell'informativa sui dati"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__data_policy_approved
+msgid "Data Policy Approved"
+msgstr "Informativa sui dati approvata"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Data Policy Text"
+msgstr "Testo dell'informativa sui dati"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__birthdate
+msgid "Date of birth"
+msgstr "Data di nascita"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "Date of birth cannot be in the future."
+msgstr "La data di nascita non può essere nel futuro."
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Default Country"
+msgstr "Nazione predefinita"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Default Language"
+msgstr "Lingua predefinita"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__default_capital_release_request_payment_term
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__capital_release_request_payment_term_default
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Default Payment Term"
+msgstr "Termine di pagamento predefinito"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid ""
+"Default account to use as the receivable account for the share payments"
+msgstr ""
+"Conto predefinito da usare come conto crediti per i versamenti delle quote"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__default_country_id
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__country_id_default
+msgid "Default country"
+msgstr "Nazione predefinita"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Default country in subscription forms"
+msgstr "Nazione predefinita nei moduli di adesione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__default_lang_id
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__lang_id_default
+msgid "Default lang"
+msgstr "Lingua predefinita"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Default language in subscription forms"
+msgstr "Lingua predefinita nei moduli di adesione"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_res_company__default_capital_release_request_payment_term
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__capital_release_request_payment_term_default
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Default payment term to use for capital release requests"
+msgstr ""
+"Termine di pagamento predefinito per le richieste di versamento del capitale"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_product_product__default_share_product
+#: model:ir.model.fields,field_description:cooperator.field_product_template__default_share_product
+msgid "Default share product"
+msgstr "Tipo di quota predefinito"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__display_data_policy_approval
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__display_data_policy_approval
+msgid "Display Data Policy Approval"
+msgstr "Mostra l'approvazione dell'informativa sui dati"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__display_financial_risk_approval
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__display_financial_risk_approval
+msgid "Display Financial Risk Approval"
+msgstr "Mostra l'approvazione del rischio finanziario"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__display_generic_rules_approval
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__display_generic_rules_approval
+msgid "Display Generic Rules Approval"
+msgstr "Mostra l'approvazione delle regole generali"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__display_internal_rules_approval
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__display_internal_rules_approval
+msgid "Display Internal Rules Approval"
+msgstr "Mostra l'approvazione del regolamento interno"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_account_chart_template__display_name
+#: model:ir.model.fields,field_description:cooperator.field_account_invoice_report__display_name
+#: model:ir.model.fields,field_description:cooperator.field_account_journal__display_name
+#: model:ir.model.fields,field_description:cooperator.field_account_move__display_name
+#: model:ir.model.fields,field_description:cooperator.field_account_move_line__display_name
+#: model:ir.model.fields,field_description:cooperator.field_account_payment__display_name
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__display_name
+#: model:ir.model.fields,field_description:cooperator.field_mail_template__display_name
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__display_name
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__display_name
+#: model:ir.model.fields,field_description:cooperator.field_product_template__display_name
+#: model:ir.model.fields,field_description:cooperator.field_res_company__display_name
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__display_name
+#: model:ir.model.fields,field_description:cooperator.field_share_line__display_name
+#: model:ir.model.fields,field_description:cooperator.field_share_line_update_info__display_name
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__display_name
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__display_name
+#: model:ir.model.fields,field_description:cooperator.field_validate_subscription_request__display_name
+msgid "Display Name"
+msgstr "Nome visualizzato"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Display a logo on the PDF reports"
+msgstr "Mostra un logo nei report PDF"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Display a second logo on the PDF reports"
+msgstr "Mostra un secondo logo nei report PDF"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid ""
+"Display information about the financial risk on the cooperator website form"
+msgstr ""
+"Mostra le informazioni sul rischio finanziario nel modulo di adesione del "
+"sito"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__display_logo1
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__display_logo1
+msgid "Display logo 1"
+msgstr "Mostra logo 1"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__display_logo2
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__display_logo2
+msgid "Display logo 2"
+msgstr "Mostra logo 2"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_product_product__display_on_website
+#: model:ir.model.fields,field_description:cooperator.field_product_template__display_on_website
+msgid "Display on website"
+msgstr "Mostra sul sito web"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Display the data policy on the cooperator website form"
+msgstr "Mostra l'informativa sui dati nel modulo di adesione del sito"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Display the generic rules on the cooperator website form"
+msgstr "Mostra le regole generali nel modulo di adesione del sito"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Display the internal rules on the cooperator website form"
+msgstr "Mostra il regolamento interno nel modulo di adesione del sito"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__operation_request__state__done
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__state__done
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_request_filter
+msgid "Done"
+msgstr "Completata"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__operation_request__state__draft
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__state__draft
+#: model_terms:ir.ui.view,arch_db:cooperator.operation_request_form
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_request_filter
+msgid "Draft"
+msgstr "Bozza"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__effective_date
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__effective_date
+#: model:ir.model.fields,field_description:cooperator.field_res_users__effective_date
+#: model:ir.model.fields,field_description:cooperator.field_share_line__effective_date
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_certificate_document
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_register
+msgid "Effective Date"
+msgstr "Data di decorrenza"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__member
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__member
+#: model:ir.model.fields,field_description:cooperator.field_res_users__member
+msgid "Effective cooperator"
+msgstr "Socio effettivo"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__effective_date
+#: model_terms:ir.ui.view,arch_db:cooperator.view_share_line_filter
+msgid "Effective date"
+msgstr "Data di decorrenza"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__email
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__email
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__email
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_register
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Email"
+msgstr "E-mail"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_mail_template
+msgid "Email Templates"
+msgstr "Modelli e-mail"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "Email and Company Email must be different."
+msgstr "L'email e l'email aziendale devono essere diverse."
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_register_filter
+msgid "Entry type"
+msgstr "Tipo di registrazione"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/wizard/update_share_line.py:0
+msgid "Error the update return more than one subscription register lines."
+msgstr ""
+"Errore: l'aggiornamento restituisce più di una riga del registro delle "
+"sottoscrizioni."
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.operation_request_form
+msgid "Execute"
+msgstr "Esegui"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__gender__female
+msgid "Female"
+msgstr "Femmina"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Financial Risk"
+msgstr "Rischio finanziario"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__financial_risk_approval_text
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__financial_risk_approval_text
+msgid "Financial Risk Approval Text"
+msgstr "Testo approvazione rischio finanziario"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__financial_risk_approved
+msgid "Financial Risk Approved"
+msgstr "Rischio finanziario approvato"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Financial Risk Information Text"
+msgstr "Testo informazioni rischio finanziario"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__firstname
+msgid "First name"
+msgstr "Nome"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__message_follower_ids
+msgid "Followers"
+msgstr "Seguito da"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguito da (partner)"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_subscription_request__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Icona Font Awesome es. fa-tasks"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_certificate_document
+msgid "For the board of"
+msgstr "Per il consiglio di"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_operation_request__subscription_request
+msgid ""
+"For transfer operations: if the share receiver isn't a (former) member then "
+"a subscription form must be filled."
+msgstr ""
+"Per i trasferimenti: se chi riceve le quote non è socio (o ex socio), va "
+"compilata una domanda di ammissione."
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Force cooperators to have only one type of share"
+msgstr "Obbliga i soci ad avere un solo tipo di quota"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_product_product__force_min_qty
+#: model:ir.model.fields,field_description:cooperator.field_product_template__force_min_qty
+msgid "Force minimum quantity?"
+msgstr "Imponi la quantità minima?"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__capital_release_request_date
+msgid "Force the capital release request date"
+msgstr "Forza la data della richiesta di versamento del capitale"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__contact_person_function
+msgid "Function"
+msgstr "Funzione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__gender
+msgid "Gender"
+msgstr "Genere"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "General Settings"
+msgstr "Impostazioni generali"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Generic Rules"
+msgstr "Regole generali"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__generic_rules_approval_text
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__generic_rules_approval_text
+msgid "Generic Rules Approval Text"
+msgstr "Testo di approvazione delle regole generali"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__generic_rules_approved
+msgid "Generic Rules Approved"
+msgstr "Regole generali approvate"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Generic Rules Text"
+msgstr "Testo delle regole generali"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_account_journal__get_cooperator_payment
+msgid "Get cooperator payments?"
+msgstr "Estrai i pagamenti dei soci?"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_account_journal__get_general_payment
+msgid "Get general payments?"
+msgstr "Estrai i pagamenti generici?"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__has_message
+msgid "Has Message"
+msgstr "Ha un messaggio"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__already_cooperator
+msgid "I'm already cooperator"
+msgstr "Sono già socio"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_account_chart_template__id
+#: model:ir.model.fields,field_description:cooperator.field_account_invoice_report__id
+#: model:ir.model.fields,field_description:cooperator.field_account_journal__id
+#: model:ir.model.fields,field_description:cooperator.field_account_move__id
+#: model:ir.model.fields,field_description:cooperator.field_account_move_line__id
+#: model:ir.model.fields,field_description:cooperator.field_account_payment__id
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__id
+#: model:ir.model.fields,field_description:cooperator.field_mail_template__id
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__id
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__id
+#: model:ir.model.fields,field_description:cooperator.field_product_template__id
+#: model:ir.model.fields,field_description:cooperator.field_res_company__id
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__id
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__id
+#: model:ir.model.fields,field_description:cooperator.field_share_line__id
+#: model:ir.model.fields,field_description:cooperator.field_share_line_update_info__id
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__id
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__id
+#: model:ir.model.fields,field_description:cooperator.field_validate_subscription_request__id
+msgid "ID"
+msgstr "ID"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__activity_exception_icon
+msgid "Icon"
+msgstr "Icona"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_subscription_request__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Icona per indicare un'attività eccezione."
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_res_company__unmix_share_type
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__unmix_share_type
+msgid ""
+"If checked, A cooperator will be authorised to have only one type of share"
+msgstr "Se selezionata, un socio può avere un solo tipo di quota"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_subscription_request__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Se selezionata, ci sono nuovi messaggi che richiedono attenzione."
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_subscription_request__message_has_error
+#: model:ir.model.fields,help:cooperator.field_subscription_request__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Se selezionata, alcuni messaggi hanno un errore di consegna."
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_res_company__cooperator_capital_release_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_company__cooperator_certificate_increase_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_company__cooperator_certificate_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_company__cooperator_confirmation_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_company__cooperator_share_transfer_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_company__cooperator_share_update_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_company__cooperator_share_update_no_shares_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_company__cooperator_waiting_list_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__cooperator_capital_release_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__cooperator_certificate_increase_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__cooperator_certificate_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__cooperator_confirmation_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__cooperator_share_transfer_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__cooperator_share_update_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__cooperator_share_update_no_shares_mail_template
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__cooperator_waiting_list_mail_template
+msgid "If left empty, the default global mail template will be used."
+msgstr ""
+"Se lasciato vuoto, verrà usato il modello e-mail generale predefinito."
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__type__increase
+msgid "Increase number of share"
+msgstr "Ulteriore sottoscrizione di quote"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.cooperative_membership_view_search
+msgid "Individuals"
+msgstr "Persone fisiche"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.product_template_form_view
+msgid "Info"
+msgstr "Informazioni"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Internal Rules"
+msgstr "Regolamento interno"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__internal_rules_approval_text
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__internal_rules_approval_text
+msgid "Internal Rules Approval Text"
+msgstr "Testo di approvazione del regolamento interno"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Internal Rules Text"
+msgstr "Testo del regolamento interno"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_request_filter
+msgid "Invalid IBAN"
+msgstr "IBAN non valido"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__invoice
+msgid "Invoice"
+msgstr "Fattura"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_account_invoice_report
+msgid "Invoices Statistics"
+msgstr "Statistiche fatture"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__message_is_follower
+msgid "Is Follower"
+msgstr "Segue"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__is_company
+msgid "Is a Company"
+msgstr "È un'azienda"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__is_company
+msgid "Is a company"
+msgstr "È un'azienda"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__is_operation
+msgid "Is an operation"
+msgstr "È un'operazione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__is_company
+msgid "Is company?"
+msgstr "È un'azienda?"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__data_policy_approval_required
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__data_policy_approval_required
+msgid "Is data policy approval required?"
+msgstr "Approvazione dell'informativa sui dati obbligatoria?"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__financial_risk_approval_required
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__financial_risk_approval_required
+msgid "Is financial risk approval required?"
+msgstr "Approvazione del rischio finanziario obbligatoria?"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__generic_rules_approval_required
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__generic_rules_approval_required
+msgid "Is generic rules approval required?"
+msgstr "Approvazione delle regole generali obbligatoria?"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__internal_rules_approval_required
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__internal_rules_approval_required
+msgid "Is internal rules approval required?"
+msgstr "Approvazione del regolamento interno obbligatoria?"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_product_product__is_share
+#: model:ir.model.fields,field_description:cooperator.field_product_template__is_share
+msgid "Is share?"
+msgstr "È una quota?"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_account_journal
+msgid "Journal"
+msgstr "Registro"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_account_move
+msgid "Journal Entry"
+msgstr "Registrazione contabile"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_account_move_line
+msgid "Journal Item"
+msgstr "Movimento contabile"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_subscription_request__capital_release_request_date
+msgid "Keep empty to use the current date"
+msgstr "Lasciare vuoto per usare la data odierna"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__lang
+msgid "Language"
+msgstr "Lingua"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__write_uid
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__write_uid
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__write_uid
+#: model:ir.model.fields,field_description:cooperator.field_share_line__write_uid
+#: model:ir.model.fields,field_description:cooperator.field_share_line_update_info__write_uid
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__write_uid
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__write_uid
+#: model:ir.model.fields,field_description:cooperator.field_validate_subscription_request__write_uid
+msgid "Last Updated by"
+msgstr "Ultimo aggiornamento di"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__write_date
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__write_date
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__write_date
+#: model:ir.model.fields,field_description:cooperator.field_share_line__write_date
+#: model:ir.model.fields,field_description:cooperator.field_share_line_update_info__write_date
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__write_date
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__write_date
+#: model:ir.model.fields,field_description:cooperator.field_validate_subscription_request__write_date
+msgid "Last Updated on"
+msgstr "Ultimo aggiornamento il"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__lastname
+msgid "Last name"
+msgstr "Cognome"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__representative
+#: model:ir.model.fields,field_description:cooperator.field_res_users__representative
+msgid "Legal Representative"
+msgstr "Rappresentante legale"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__representative_of_member_company
+#: model:ir.model.fields,field_description:cooperator.field_res_users__representative_of_member_company
+msgid "Legal Representative of Member Company"
+msgstr "Rappresentante legale dell'azienda socia"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Logo 1"
+msgstr "Logo 1"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Logo 2"
+msgstr "Logo 2"
+
+#. module: cooperator
+#: model:ir.actions.act_window,name:cooperator.mail_template_action
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_templates
+msgid "Mail Templates"
+msgstr "Modelli e-mail"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_product_product__mail_template
+#: model:ir.model.fields,field_description:cooperator.field_product_template__mail_template
+msgid "Mail template"
+msgstr "Modello e-mail"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__gender__male
+msgid "Male"
+msgstr "Maschio"
+
+#. module: cooperator
+#: model:ir.module.category,description:cooperator.module_category_cooperator_management
+msgid "Manage your cooperative."
+msgstr "Gestisci la tua cooperativa."
+
+#. module: cooperator
+#: model:res.groups,name:cooperator.cooperator_group_manager
+msgid "Manager"
+msgstr "Responsabile"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__source__manual
+msgid "Manual"
+msgstr "Manuale"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Maximum amount"
+msgstr "Importo massimo"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__subscription_maximum_amount
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__subscription_maximum_amount
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Maximum authorised subscription amount"
+msgstr "Importo massimo sottoscrivibile"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__message_has_error
+msgid "Message Delivery error"
+msgstr "Errore di consegna messaggio"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__message_ids
+msgid "Messages"
+msgstr "Messaggi"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_product_product__minimum_quantity
+#: model:ir.model.fields,field_description:cooperator.field_product_template__minimum_quantity
+msgid "Minimum quantity"
+msgstr "Quantità minima"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Scadenza mia attività"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__name
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__name
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_register
+msgid "Name"
+msgstr "Nominativo"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__type__new
+msgid "New Cooperator"
+msgstr "Nuovo socio"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Scadenza prossima attività"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__activity_summary
+msgid "Next Activity Summary"
+msgstr "Riepilogo prossima attività"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__activity_type_id
+msgid "Next Activity Type"
+msgstr "Tipo prossima attività"
+
+#. module: cooperator
+#: model_terms:ir.actions.act_window,help:cooperator.action_company_representative_form
+#: model_terms:ir.actions.act_window,help:cooperator.action_partner_cooperator_candidate_form
+#: model_terms:ir.actions.act_window,help:cooperator.action_partner_cooperator_form
+msgid "No contacts found"
+msgstr "Nessun contatto trovato"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/wizard/partner_create_subscription.py:0
+msgid "No default share product found for this type of partner."
+msgstr "Nessun tipo di quota predefinito trovato per questo tipo di partner."
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.cooperative_membership_view_tree
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_register
+msgid "Number"
+msgstr "Numero"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__name
+msgid "Number Operation"
+msgstr "Numero operazione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Numero di azioni"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_share_line__share_number
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__ordered_parts
+msgid "Number of Share"
+msgstr "Numero di quote"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_subscription_register
+msgid "Number of Shares"
+msgstr "Numero di quote"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__message_has_error_counter
+msgid "Number of errors"
+msgstr "Numero di errori"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_subscription_request__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Numero di messaggi che richiedono un'azione"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_subscription_request__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Numero di messaggi con errore di consegna"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__number_of_share
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__quantity
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__number_of_share
+#: model:ir.model.fields,field_description:cooperator.field_res_users__number_of_share
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__quantity
+msgid "Number of share"
+msgstr "Numero di quote"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "Number of share must be greater than 0."
+msgstr "Il numero di quote deve essere superiore a zero."
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__quantity_to
+msgid "Number of share to"
+msgstr "Numero di quote (destinazione)"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_res_partner_filter
+msgid "Old Cooperators"
+msgstr "Ex soci"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__old_member
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__old_member
+#: model:ir.model.fields,field_description:cooperator.field_res_users__old_member
+msgid "Old cooperator"
+msgstr "Ex socio"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "One share type per cooperator"
+msgstr "Un solo tipo di quota per socio"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "Only blocked requests can be unblocked."
+msgstr "Solo le richieste bloccate possono essere sbloccate."
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "Only draft request can be put on the waiting list."
+msgstr "Solo le richieste in bozza possono essere messe in lista d'attesa."
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "Only draft requests can be blocked."
+msgstr "Solo le richieste in bozza possono essere bloccate."
+
+#. module: cooperator
+#: model:ir.model.constraint,message:cooperator.constraint_cooperative_membership_company_id_partner_id_key
+msgid ""
+"Only one cooperative membership record can exist per partner (per company)"
+msgstr "Per ogni partner può esistere una sola qualità di socio (per azienda)"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__source__operation
+msgid "Operation"
+msgstr "Operazione"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_subscription_register
+msgid "Operation Number"
+msgstr "Numero operazione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__operation_request_id
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_operation_request
+msgid "Operation Request"
+msgstr "Richiesta di operazione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__operation_type
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__type
+#: model_terms:ir.ui.view,arch_db:cooperator.report_subscription_register
+msgid "Operation Type"
+msgstr "Tipo di operazione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__subscription_amount
+msgid "Operation amount"
+msgstr "Importo dell'operazione"
+
+#. module: cooperator
+#: model:ir.actions.act_window,name:cooperator.operation_request_action
+#: model:ir.model,name:cooperator.model_operation_request
+#: model_terms:ir.ui.view,arch_db:cooperator.operation_request_form
+msgid "Operation request"
+msgstr "Richiesta di operazione"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__gender__other
+msgid "Other"
+msgstr "Altro"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__state__paid
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_request_filter
+msgid "Paid"
+msgstr "Pagata"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__partner_id
+msgid "Partner"
+msgstr "Partner"
+
+#. module: cooperator
+#: model:mail.template,subject:cooperator.email_template_certificate
+#: model:mail.template,subject:cooperator.email_template_share_increase
+msgid "Payment Received Confirmation"
+msgstr "Conferma di ricezione del pagamento"
+
+#. module: cooperator
+#: model:mail.template,name:cooperator.email_template_certificate
+msgid "Payment Received Confirmation: Cooperator Certificate"
+msgstr "Conferma di ricezione del pagamento: certificato di socio"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_account_payment
+msgid "Payments"
+msgstr "Pagamenti"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__phone
+msgid "Phone"
+msgstr "Telefono"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid ""
+"Please define income account for this product: \"%(name)s\" (id: %(id)s) - "
+"or for its category: \"%(category)s\"."
+msgstr ""
+"Definire un conto di ricavo per il prodotto \"%(name)s\" (id: %(id)s) o per "
+"la sua categoria \"%(category)s\"."
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "Please enter the full birth year with all digits (e.g., 1990, not 90)."
+msgstr "Inserire l'anno di nascita con tutte le cifre (es. 1990, non 90)."
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_invoice_document
+msgid "Please use the following communication for your payment:"
+msgstr "Per il versamento indicare la seguente causale:"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_operation_request__share_to_unit_price
+#: model:ir.model.fields,help:cooperator.field_operation_request__share_unit_price
+#: model:ir.model.fields,help:cooperator.field_partner_create_subscription__share_unit_price
+#: model:ir.model.fields,help:cooperator.field_subscription_request__share_unit_price
+msgid "Price at which the product is sold to customers."
+msgstr "Prezzo di vendita del prodotto al cliente."
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_product_template
+msgid "Product"
+msgstr "Prodotto"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_certificate_document
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_register
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_tree
+msgid "Quantity"
+msgstr "Quantità"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__receiver_not_member
+msgid "Receiver is not a member"
+msgstr "Chi riceve le quote non è socio"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_view_form
+msgid "Reference"
+msgstr "Riferimento"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.operation_request_form
+msgid "Refuse"
+msgstr "Rifiuta"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__operation_request__state__refused
+msgid "Refused"
+msgstr "Rifiutata"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__register_number
+msgid "Register Company Number"
+msgstr "Numero di registro delle imprese"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__register_number_operation
+msgid "Register Number Operation"
+msgstr "Numero dell'operazione nel registro"
+
+#. module: cooperator
+#: model:ir.ui.menu,name:cooperator.menu_move_out_invoice_type
+msgid "Register Payment"
+msgstr "Registra pagamento"
+
+#. module: cooperator
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_main_register
+msgid "Registers"
+msgstr "Registri"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_account_invoice_report__release_capital_request
+msgid "Release capital request"
+msgstr "Richiesta di versamento del capitale"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_account_bank_statement_line__release_capital_request
+#: model:ir.model.fields,field_description:cooperator.field_account_move__release_capital_request
+msgid "Release of capital request"
+msgstr "Richiesta di versamento del capitale"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Report template"
+msgstr "Modello del report"
+
+#. module: cooperator
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_main_reporting
+msgid "Reporting"
+msgstr "Reportistica"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__res_partner__type__representative
+msgid "Representative"
+msgstr "Rappresentante"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__representative_email
+msgid "Representative email"
+msgstr "E-mail rappresentante"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__representative_firstname
+msgid "Representative first name"
+msgstr "Nome rappresentante"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__representative_lastname
+msgid "Representative last name"
+msgstr "Cognome rappresentante"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_tree
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_request_filter
+msgid "Request Date"
+msgstr "Data richiesta"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__request_date
+msgid "Request date"
+msgstr "Data richiesta"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_request_filter
+msgid "Request type"
+msgstr "Tipo di domanda"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Require Approval"
+msgstr "Richiede approvazione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__user_id
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__user_id
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__user_id
+msgid "Responsible"
+msgstr "Responsabile"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__activity_user_id
+msgid "Responsible User"
+msgstr "Utente responsabile"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Errore di consegna SMS"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "SUBJ"
+msgstr "SUBJ"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__same_address
+msgid "Same address"
+msgstr "Stesso indirizzo"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_share_line_filter
+msgid "Search Share Line"
+msgstr "Cerca riga di quota"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_register_filter
+msgid "Search Subscription Register"
+msgstr "Cerca nel registro delle sottoscrizioni"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_request_filter
+msgid "Search Subscription Request"
+msgstr "Cerca domanda di ammissione"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__operation_request__operation_type__sell_back
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_register__type__sell_back
+msgid "Sell Back"
+msgstr "Rimborso quote (recesso)"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_register_filter
+msgid "Sell back"
+msgstr "Rimborso quote (recesso)"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__send_capital_release_email
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__send_capital_release_email
+msgid "Send Capital Release email"
+msgstr "Invia l'email di richiesta di versamento"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__send_share_transfer_email
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__send_share_transfer_email
+msgid "Send Share Transfer Email"
+msgstr "Invia l'email di trasferimento quote"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__send_share_update_email
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__send_share_update_email
+msgid "Send Share Update Email"
+msgstr "Invia l'email di aggiornamento quote"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__send_waiting_list_email
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__send_waiting_list_email
+msgid "Send Waiting List email"
+msgstr "Invia l'email di lista d'attesa"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Send a confirmation email message when a subscription is received"
+msgstr "Invia un'email di conferma quando arriva una domanda di ammissione"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid ""
+"Send an email message containing the capital release request when a "
+"subscription is validated"
+msgstr ""
+"Invia un'email con la richiesta di versamento del capitale quando una "
+"sottoscrizione viene convalidata"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid ""
+"Send an email message containing the cooperator certificate after a share "
+"transfer"
+msgstr ""
+"Invia un'email con il certificato di socio dopo un trasferimento di quote"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid ""
+"Send an email message containing the cooperator certificate after a "
+"successful payment"
+msgstr ""
+"Invia un'email con il certificato di socio dopo un pagamento andato a buon "
+"fine"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid ""
+"Send an email message containing the cooperator certificate when shares of a"
+" cooperator are updated"
+msgstr ""
+"Invia un'email con il certificato di socio quando le quote di un socio "
+"vengono aggiornate"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Send an email message when a subscription is put on the waiting list"
+msgstr ""
+"Invia un'email quando una domanda di ammissione viene messa in lista "
+"d'attesa"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__send_certificate_email
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__send_certificate_email
+msgid "Send certificate email"
+msgstr "Invia l'email del certificato"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__send_confirmation_email
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__send_confirmation_email
+msgid "Send confirmation email"
+msgstr "Invia l'email di conferma"
+
+#. module: cooperator
+#: model:mail.template,description:cooperator.email_template_share_increase
+msgid ""
+"Sent to cooperators in case of share increase with their cooperator "
+"certificate in attachment"
+msgstr ""
+"Inviato ai soci in caso di ulteriore sottoscrizione, con il certificato di "
+"socio in allegato"
+
+#. module: cooperator
+#: model:mail.template,description:cooperator.email_template_share_transfer
+msgid ""
+"Sent to cooperators in case of share transfer with their cooperator "
+"certificate in attachment"
+msgstr ""
+"Inviato ai soci in caso di trasferimento di quote, con il certificato di "
+"socio in allegato"
+
+#. module: cooperator
+#: model:mail.template,description:cooperator.email_template_share_update_no_shares
+msgid ""
+"Sent to cooperators in case of share update and they have no remaining "
+"shares (ergo no attachment)"
+msgstr ""
+"Inviato ai soci in caso di aggiornamento delle quote quando non hanno più "
+"quote (quindi senza allegato)"
+
+#. module: cooperator
+#: model:mail.template,description:cooperator.email_template_share_update
+msgid ""
+"Sent to cooperators in case of share update with their cooperator "
+"certificate in attachment"
+msgstr ""
+"Inviato ai soci in caso di aggiornamento delle quote, con il certificato di "
+"socio in allegato"
+
+#. module: cooperator
+#: model:mail.template,description:cooperator.email_template_confirmation
+msgid "Sent to cooperators to confirm their subscription request"
+msgstr "Inviato ai soci per confermare la loro domanda di ammissione"
+
+#. module: cooperator
+#: model:mail.template,description:cooperator.email_template_waiting_list
+msgid ""
+"Sent to cooperators when their subscription request is added to the waiting "
+"list"
+msgstr ""
+"Inviato ai soci quando la loro domanda di ammissione è messa in lista "
+"d'attesa"
+
+#. module: cooperator
+#: model:mail.template,description:cooperator.email_template_release_capital
+msgid "Sent to cooperators with their capital release request in attachment"
+msgstr ""
+"Inviato ai soci con la richiesta di versamento del capitale in allegato"
+
+#. module: cooperator
+#: model:mail.template,description:cooperator.email_template_certificate
+msgid "Sent to cooperators with their cooperator certificate in attachment"
+msgstr "Inviato ai soci con il certificato di socio in allegato"
+
+#. module: cooperator
+#: model:ir.actions.act_window,name:cooperator.action_cooperator_config
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_settings
+msgid "Settings"
+msgstr "Impostazioni"
+
+#. module: cooperator
+#: model:mail.template,name:cooperator.email_template_share_increase
+msgid "Share Increase: Payment Received Confirmation: Cooperator Certificate"
+msgstr ""
+"Ulteriore sottoscrizione: conferma di ricezione del pagamento: certificato "
+"di socio"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.product_template_form_view
+msgid "Share Information"
+msgstr "Informazioni sulle quote"
+
+#. module: cooperator
+#: model:ir.actions.act_window,name:cooperator.share_line_action
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__share_ids
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__share_ids
+#: model:ir.model.fields,field_description:cooperator.field_res_users__share_ids
+msgid "Share Lines"
+msgstr "Righe di quota"
+
+#. module: cooperator
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_main_subscription
+msgid "Share Management"
+msgstr "Gestione quote"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__share_qty
+msgid "Share Quantity"
+msgstr "Quantità di quote"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__subscription_request
+msgid "Share Receiver Info"
+msgstr "Dati di chi riceve le quote"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Share Subscription Confirmation Email Message"
+msgstr "Messaggio e-mail di conferma della sottoscrizione"
+
+#. module: cooperator
+#: model:mail.template,subject:cooperator.email_template_share_transfer
+msgid "Share Transfer Confirmation"
+msgstr "Conferma del trasferimento di quote"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Share Transfer Email Message"
+msgstr "Messaggio e-mail di trasferimento quote"
+
+#. module: cooperator
+#: model:mail.template,name:cooperator.email_template_share_transfer
+msgid "Share Transfer: Cooperator Certificate"
+msgstr "Trasferimento quote: certificato di socio"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__share_product
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_certificate_document
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_register
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_tree
+msgid "Share Type"
+msgstr "Tipo di quota"
+
+#. module: cooperator
+#: model:mail.template,name:cooperator.email_template_share_update_no_shares
+msgid "Share Update (No Remaining Shares): Cooperator Certificate"
+msgstr "Aggiornamento quote (nessuna quota residua): certificato di socio"
+
+#. module: cooperator
+#: model:mail.template,subject:cooperator.email_template_share_update
+#: model:mail.template,subject:cooperator.email_template_share_update_no_shares
+msgid "Share Update Confirmation"
+msgstr "Conferma dell'aggiornamento quote"
+
+#. module: cooperator
+#: model:mail.template,name:cooperator.email_template_share_update
+msgid "Share Update: Cooperator Certificate"
+msgstr "Aggiornamento quote: certificato di socio"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__cooperator_confirmation_mail_template
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__cooperator_confirmation_mail_template
+msgid "Share confirmation email template"
+msgstr "Modello e-mail di conferma della sottoscrizione"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_share_line
+#: model:ir.model.fields,field_description:cooperator.field_share_line_update_info__share_line
+#: model_terms:ir.ui.view,arch_db:cooperator.share_line_form
+msgid "Share line"
+msgstr "Riga di quota"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_share_line_update_info
+msgid "Share line update info"
+msgstr "Aggiornamento dati della riga di quota"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__share_unit_price
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__share_unit_price
+#: model:ir.model.fields,field_description:cooperator.field_share_line__share_unit_price
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__share_unit_price
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__share_unit_price
+msgid "Share price"
+msgstr "Prezzo della quota"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_partner_form
+msgid "Share subscriptions"
+msgstr "Sottoscrizioni di quote"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__share_to_unit_price
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__share_to_unit_price
+msgid "Share to price"
+msgstr "Prezzo della quota di destinazione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__share_to_product_id
+msgid "Share to type"
+msgstr "Tipo di quota di destinazione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__share_to_short_name
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__share_to_short_name
+msgid "Share to type name"
+msgstr "Nome del tipo di quota di destinazione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__cooperator_share_update_no_shares_mail_template
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__cooperator_share_update_no_shares_mail_template
+msgid "Share transfer (no remaining shares) email template"
+msgstr "Modello e-mail di trasferimento quote (nessuna quota residua)"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__cooperator_share_transfer_mail_template
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__cooperator_share_transfer_mail_template
+msgid "Share transfer email template"
+msgstr "Modello e-mail di trasferimento quote"
+
+#. module: cooperator
+#: model:ir.actions.act_window,name:cooperator.product_template_action
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__share_product_id
+#: model:ir.model.fields,field_description:cooperator.field_share_line__share_product_id
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__share_product_id
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__share_product_id
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_share_product
+msgid "Share type"
+msgstr "Tipo di quota"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__share_short_name
+#: model:ir.model.fields,field_description:cooperator.field_share_line__share_short_name
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__share_short_name
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__share_short_name
+msgid "Share type name"
+msgstr "Nome del tipo di quota"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__cooperator_share_update_mail_template
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__cooperator_share_update_mail_template
+msgid "Share update email template"
+msgstr "Modello e-mail di aggiornamento quote"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_partner_form
+msgid "Shares"
+msgstr "Quote"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Shares Update Email Message"
+msgstr "Messaggio e-mail di aggiornamento quote"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_product_product__short_name
+#: model:ir.model.fields,field_description:cooperator.field_product_template__short_name
+msgid "Short name"
+msgstr "Nome breve"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__skip_iban_control
+msgid "Skip IBAN Control"
+msgstr "Salta controllo IBAN"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__source
+msgid "Source"
+msgstr "Origine"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__state
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__state
+msgid "State"
+msgstr "Stato"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_subscription_request__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Stato in base alle attività\n"
+"Scaduto: la data richiesta è trascorsa\n"
+"Oggi: la data attività è oggi\n"
+"Pianificato: attività future."
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.operation_request_form
+msgid "Submit"
+msgstr "Invia"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_register__type__subscription
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_register_filter
+msgid "Subscription"
+msgstr "Sottoscrizione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__date
+#: model_terms:ir.ui.view,arch_db:cooperator.report_subscription_register
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_register_filter
+msgid "Subscription Date"
+msgstr "Data di sottoscrizione"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+#: model:ir.model.fields,field_description:cooperator.field_res_company__subscription_journal_id
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__subscription_journal_id
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Subscription Journal"
+msgstr "Registro contabile delle sottoscrizioni"
+
+#. module: cooperator
+#: model:ir.actions.act_window,name:cooperator.subscription_register_action
+#: model:ir.actions.report,name:cooperator.action_cooperator_subscription_report
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_subscription_register
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_register_form
+msgid "Subscription Register"
+msgstr "Registro delle sottoscrizioni"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_subscription_request
+msgid "Subscription Request"
+msgstr "Domanda di ammissione"
+
+#. module: cooperator
+#: model:mail.template,subject:cooperator.email_template_waiting_list
+msgid "Subscription Request Added to Waiting List"
+msgstr "Domanda di ammissione messa in lista d'attesa"
+
+#. module: cooperator
+#: model:mail.template,name:cooperator.email_template_confirmation
+#: model:mail.template,subject:cooperator.email_template_confirmation
+msgid "Subscription Request Confirmation"
+msgstr "Conferma della domanda di ammissione"
+
+#. module: cooperator
+#: model:mail.template,name:cooperator.email_template_waiting_list
+msgid "Subscription Request on Waiting List"
+msgstr "Domanda di ammissione in lista d'attesa"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.operation_request_form
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_view_form
+msgid "Subscription Requests"
+msgstr "Domande di ammissione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_partner_create_subscription__subscription_amount
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__subscription_amount
+msgid "Subscription amount"
+msgstr "Importo della sottoscrizione"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__date
+msgid "Subscription date request"
+msgstr "Data della domanda"
+
+#. module: cooperator
+#: model:ir.model,name:cooperator.model_subscription_register
+msgid "Subscription register"
+msgstr "Registro delle sottoscrizioni"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_account_bank_statement_line__subscription_request
+#: model:ir.model.fields,field_description:cooperator.field_account_move__subscription_request
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__subscription_request_ids
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__subscription_request_ids
+#: model:ir.model.fields,field_description:cooperator.field_res_users__subscription_request_ids
+msgid "Subscription request"
+msgstr "Domanda di ammissione"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_create_subscription
+msgid ""
+"Subscription request will be created with data from the\n"
+"                    partner."
+msgstr ""
+"La domanda di ammissione sarà creata con i dati del\n"
+"                    partner."
+
+#. module: cooperator
+#: model:ir.actions.act_window,name:cooperator.subscription_request_action
+#: model:ir.ui.menu,name:cooperator.menu_cooperator_subscription_request
+msgid "Subscriptions"
+msgstr "Sottoscrizioni"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_res_company__data_policy_approval_text
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__data_policy_approval_text
+msgid "Text to display aside the checkbox to approve data policy."
+msgstr "Testo accanto alla casella di approvazione dell'informativa sui dati."
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_res_company__financial_risk_approval_text
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__financial_risk_approval_text
+msgid "Text to display aside the checkbox to approve financial risk."
+msgstr "Testo accanto alla casella di approvazione del rischio finanziario."
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_res_company__internal_rules_approval_text
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__internal_rules_approval_text
+msgid "Text to display aside the checkbox to approve internal rules."
+msgstr "Testo accanto alla casella di approvazione del regolamento interno."
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_res_company__generic_rules_approval_text
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__generic_rules_approval_text
+msgid "Text to display aside the checkbox to approve the generic rules."
+msgstr "Testo accanto alla casella di approvazione delle regole generali."
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "The checkbox already cooperator is checked please select a cooperator."
+msgstr "La casella «Sono già socio» è selezionata: selezionare un socio."
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid "The cooperator can't hand over more shares that he/she owns."
+msgstr "Il socio non può cedere più quote di quelle che possiede."
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid ""
+"The cooperator doesn't own this share type. Please choose the appropriate "
+"share type."
+msgstr ""
+"Il socio non possiede questo tipo di quota. Scegliere il tipo di quota "
+"corretto."
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid "The effective date can not be in the future."
+msgstr "La data di ammissione non può essere nel futuro."
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid ""
+"The information of the receiver are not correct. Please correct the "
+"information before submitting"
+msgstr ""
+"I dati di chi riceve le quote non sono corretti. Correggerli prima di "
+"inviare"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid "The is_operation field of the subscription request must be true"
+msgstr "Il campo is_operation della domanda di ammissione deve essere vero"
+
+#. module: cooperator
+#: model:ir.model.constraint,message:cooperator.constraint_share_line_share_number_is_positive
+msgid "The number of shares cannot be negative."
+msgstr "Il numero di quote non può essere negativo."
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "The request must be in draft or on waiting list to be validated"
+msgstr ""
+"La richiesta deve essere in bozza o in lista d'attesa per essere convalidata"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid "The source field of the subscription request must be set to operation"
+msgstr ""
+"Il campo Origine della domanda di ammissione deve essere impostato a "
+"Operazione"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+#: code:addons/cooperator/wizard/partner_create_subscription.py:0
+msgid ""
+"There is two different persons with the same national register number. "
+"Please proceed to a merge before to continue"
+msgstr ""
+"Ci sono due persone con lo stesso numero di registro nazionale. Unirle prima"
+" di continuare"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "These are our generic rules…"
+msgstr "Queste sono le nostre regole generali…"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "These are our internal rules…"
+msgstr "Questo è il nostro regolamento interno…"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_res_company__property_cooperator_account
+#: model:ir.model.fields,help:cooperator.field_res_config_settings__property_cooperator_account
+msgid ""
+"This account will be the default one as the receivable account for the "
+"cooperators"
+msgstr "Questo conto sarà il conto crediti predefinito per i soci"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid ""
+"This contact person is already defined for another company. Please select "
+"another contact"
+msgstr ""
+"Questa persona di contatto è già indicata per un'altra azienda. Selezionare "
+"un altro contatto"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "This is our data policy…"
+msgstr "Questa è la nostra informativa sui dati…"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "This is the financial risk…"
+msgstr "Queste sono le informazioni sul rischio finanziario…"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid ""
+"This operation can't be executed if the cooperator is not an effective "
+"member"
+msgstr ""
+"Questa operazione non può essere eseguita se il socio non è un socio "
+"effettivo"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid "This operation is not yet implemented."
+msgstr "Questa operazione non è ancora implementata."
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid "This operation must be approved before to be executed"
+msgstr "Questa operazione deve essere approvata prima di essere eseguita"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid "This share can not be subscribed an individual"
+msgstr "Questa quota non può essere sottoscritta da una persona fisica"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid "This share can not be subscribed by a company"
+msgstr "Questa quota non può essere sottoscritta da un'azienda"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid "This share type could not be transfered to %s"
+msgstr "Questo tipo di quota non può essere trasferito a %s"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_certificate_document
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_register
+msgid "Total"
+msgstr "Totale"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.cooperative_membership_view_tree
+msgid "Total Shares"
+msgstr "Totale quote"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.cooperative_membership_view_tree
+msgid "Total Shares Value"
+msgstr "Valore totale quote"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_register_tree
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_tree
+msgid "Total amount"
+msgstr "Importo totale"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_share_line__total_amount_line
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__total_amount_line
+msgid "Total amount line"
+msgstr "Importo totale della riga"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_partner_form
+msgid "Total of shares"
+msgstr "Totale quote"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_tree
+msgid "Total ordered parts"
+msgstr "Totale quote richieste"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_register_tree
+msgid "Total quantity"
+msgstr "Quantità totale"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_partner_form
+msgid "Total subscribed amount"
+msgstr "Importo totale sottoscritto"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_cooperative_membership__total_value
+#: model:ir.model.fields,field_description:cooperator.field_res_partner__total_value
+#: model:ir.model.fields,field_description:cooperator.field_res_users__total_value
+msgid "Total value of shares"
+msgstr "Valore totale quote"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__operation_request__operation_type__transfer
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_register__type__transfer
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__state__transfer
+#: model_terms:ir.ui.view,arch_db:cooperator.view_subscription_register_filter
+msgid "Transfer"
+msgstr "Trasferimento"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_operation_request__partner_id_to
+#: model:ir.model.fields,field_description:cooperator.field_subscription_register__partner_id_to
+msgid "Transfered to"
+msgstr "Trasferite a"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__type
+msgid "Type"
+msgstr "Tipo"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_subscription_request__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Tipo di attività eccezione sul record."
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_tree
+msgid "Unblock"
+msgstr "Sblocca"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_certificate_document
+msgid "Unit Price"
+msgstr "Prezzo unitario"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__unmix_share_type
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__unmix_share_type
+msgid "Unmix share type"
+msgstr "Un solo tipo di quota per socio"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_update_share_line_info
+msgid "Update Info"
+msgstr "Aggiorna dati"
+
+#. module: cooperator
+#: model:ir.actions.act_window,name:cooperator.action_view_update_share_line_info
+#: model_terms:ir.ui.view,arch_db:cooperator.view_update_share_line_info
+msgid "Update Share Line Info"
+msgstr "Aggiorna i dati della riga di quota"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_update_share_line_info
+msgid "Update Share Line Info."
+msgstr "Aggiorna i dati della riga di quota."
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.share_line_form
+msgid "Update info"
+msgstr "Aggiorna dati"
+
+#. module: cooperator
+#: model:res.groups,name:cooperator.cooperator_group_user
+msgid "User"
+msgstr "Utente"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__is_valid_iban
+msgid "Valid IBAN?"
+msgstr "IBAN valido?"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_tree
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_view_form
+#: model_terms:ir.ui.view,arch_db:cooperator.view_validate_subscription_request
+msgid "Validate"
+msgstr "Convalida"
+
+#. module: cooperator
+#: model:ir.actions.act_window,name:cooperator.action_account_invoice_confirm
+#: model:ir.model,name:cooperator.model_validate_subscription_request
+msgid "Validate subscription request"
+msgstr "Convalida la domanda di ammissione"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_validate_subscription_request
+msgid "Validate the subscription request"
+msgstr "Convalida la domanda di ammissione"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.view_validate_subscription_request
+msgid "Validate the subscription request."
+msgstr "Convalida la domanda di ammissione."
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__operation_request__state__waiting
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__state__waiting
+msgid "Waiting"
+msgstr "In attesa"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Waiting List Email Message"
+msgstr "Messaggio e-mail di lista d'attesa"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.subscription_request_view_form
+msgid "Waiting list"
+msgstr "Lista d'attesa"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__cooperator_waiting_list_mail_template
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__cooperator_waiting_list_mail_template
+msgid "Waiting list email template"
+msgstr "Modello e-mail lista d'attesa"
+
+#. module: cooperator
+#: model:ir.model.fields.selection,name:cooperator.selection__subscription_request__source__website
+msgid "Website"
+msgstr "Sito web"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__website_message_ids
+msgid "Website Messages"
+msgstr "Messaggi del sito web"
+
+#. module: cooperator
+#: model:ir.model.fields,help:cooperator.field_subscription_request__website_message_ids
+msgid "Website communication history"
+msgstr "Cronologia comunicazioni sito web"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.res_config_settings_cooperator_view_form
+msgid "Website form"
+msgstr "Modulo del sito web"
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid "You can't convert the share to the same share type."
+msgstr "Non si può convertire la quota nello stesso tipo di quota."
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "You cannot cancel a request in this state."
+msgstr "Non si può annullare una richiesta in questo stato."
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/operation_request.py:0
+msgid "You must convert all the shares to the selected type."
+msgstr "Bisogna convertire tutte le quote nel tipo selezionato."
+
+#. module: cooperator
+#. odoo-python
+#: code:addons/cooperator/models/subscription_request.py:0
+msgid "You must set a cooperator account on your company."
+msgstr "Bisogna impostare un conto soci nell'azienda."
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_subscription_request__zip_code
+msgid "Zip Code"
+msgstr "CAP"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_share_line_update_info__effective_date
+msgid "effective date"
+msgstr "Data di ammissione"
+
+#. module: cooperator
+#: model_terms:ir.ui.view,arch_db:cooperator.report_cooperator_certificate_document
+msgid "is recorded in the register of cooperators under number"
+msgstr "risulta nel libro soci con il numero"
+
+#. module: cooperator
+#: model:ir.model.fields,field_description:cooperator.field_res_company__logo_url
+#: model:ir.model.fields,field_description:cooperator.field_res_config_settings__logo_url
+msgid "logo url"
+msgstr "URL logo"
+
+#. module: cooperator
+#: model:mail.template,subject:cooperator.email_template_release_capital
+msgid ""
+"{{ object.company_id.name }} Capital Release Request (Ref {{ object.name or "
+"'n/a' }})"
+msgstr ""
+"{{ object.company_id.name }} - Richiesta di versamento del capitale (Rif. {{"
+" object.name or 'n/d' }})"
