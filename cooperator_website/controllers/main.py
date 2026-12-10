@@ -351,6 +351,16 @@ class WebsiteSubscription(http.Controller):
                 values["error"] = {"identity_card_scan"}
                 return request.render(redirect, values)
 
+        # check type for country_id
+        country_id = values.get("country_id")
+        if country_id:
+            try:
+                values["country_id"] = int(country_id)
+            except (ValueError, TypeError):
+                values["error_msg"] = _("Wrong value for Country.")
+                values["error"] = {"country_id"}
+                return request.render(redirect, values)
+
         if "iban" in required_fields:
             iban = kwargs.get("iban")
             if iban.strip():
